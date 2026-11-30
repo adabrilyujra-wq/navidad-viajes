@@ -1,0 +1,41 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.banner{
+    height: 100vh;
+    background: linear-gradient(135deg, #0f172a, #14532d);
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    color: white;
+}
+
+.banner h1{
+    font-size: 4rem;
+    margin-bottom: 20px;
+}
+
+.banner p{
+    font-size: 1.3rem;
+    margin-bottom: 25px;
+}
+
+.btn{
+    text-decoration: none;
+    background-color: #dc2626;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.btn:hover{
+    background-color: #b91c1c;
+}
