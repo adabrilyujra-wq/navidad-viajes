@@ -1,20 +1,75 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Navidad y Viajes</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Navidad y Viajes | Agencia de viajes navideños</title>
+  <meta name="description" content="Paquetes de viaje para vivir una Navidad inolvidable en París, Nueva York, Laplandia y Tokio.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=DM+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <header class="navbar">
+    <div class="contenedor nav-in">
+      <a href="index.html" class="logo">Navidad <span>&amp;</span> Viajes</a>
+      <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <ul class="menu" id="menu">
+        <li><a href="index.html" class="activo">Inicio</a></li>
+        <li><a href="productos.html">Productos</a></li>
+        <li><a href="contactos.html">Contactos</a></li>
+      </ul>
+    </div>
+  </header>
 
-    <section class="banner">
-        <h1>🎄 Navidad y Viajes ✈️</h1>
-        <p>Descubre los mejores destinos para disfrutar una Navidad inolvidable.</p>
-        <a href="productos.html" class="btn">Ver Paquetes</a>
+  <main>
+    <section class="hero">
+      <div class="hero-txt contenedor">
+        <h1>Esta Navidad, la magia está en el camino</h1>
+        <p>Viaja a las ciudades más luminosas del mundo en diciembre. Nosotros organizamos vuelos, hotel y experiencias; tú solo disfrutas.</p>
+        <a href="productos.html" class="btn btn-oro">Ver paquetes</a>
+      </div>
     </section>
 
-    <script src="script.js"></script>
-    
+    <section class="seccion contenedor">
+      <h2 class="titulo-sec">Todo listo para tus fiestas</h2>
+      <p class="sub-sec">Tres cosas que hacen especial viajar con nosotros.</p>
+      <div class="beneficios">
+        <article class="beneficio">
+          <h3>Mercados navideños</h3>
+          <p>Itinerarios que pasan por los mejores mercados, luces y pistas de hielo de cada ciudad.</p>
+        </article>
+        <article class="beneficio">
+          <h3>Todo incluido</h3>
+          <p>Vuelos, alojamiento y traslados en un solo precio, sin sorpresas al llegar.</p>
+        </article>
+        <article class="beneficio">
+          <h3>Asesoría personal</h3>
+          <p>Un agente te acompaña antes, durante y después del viaje.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="banda">
+      <div class="contenedor">
+        <h2>Los cupos de diciembre se agotan rápido</h2>
+        <a href="productos.html" class="btn btn-oro">Elegir mi destino</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="contenedor">
+      <a href="index.html" class="logo">Navidad <span>&amp;</span> Viajes</a>
+      <nav>
+        <a href="index.html">Inicio</a>
+        <a href="productos.html">Productos</a>
+        <a href="contactos.html">Contactos</a>
+      </nav>
+      <p>&copy; 2026 Navidad y Viajes. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
 </body>
 </html>
