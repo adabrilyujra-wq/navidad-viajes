@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Paquetes | Navidad y Viajes</title>
+  <meta name="description" content="Paquetes navideños a París, Nueva York, Laplandia y Tokio con precio y duración.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=DM+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="productos.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="contenedor nav-in">
+      <a href="index.html" class="logo">Navidad <span>&amp;</span> Viajes</a>
+      <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <ul class="menu" id="menu">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="productos.html" class="activo">Productos</a></li>
+        <li><a href="contactos.html">Contactos</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="cabecera">
+      <div class="contenedor">
+        <h1>Paquetes navideños</h1>
+        <p>Elige tu destino para diciembre. Precios por persona, con vuelo y hotel incluidos.</p>
+      </div>
+    </section>
+
+    <section class="seccion contenedor">
+      <div class="orden">
+        <label for="orden">Ordenar por</label>
+        <select id="orden">
+          <option value="">Destacados</option>
+          <option value="asc">Precio: menor a mayor</option>
+          <option value="desc">Precio: mayor a menor</option>
+        </select>
+      </div>
+      <div class="grid" id="grid">
+        <article class="tarjeta" data-precio="1850">
+          <div class="tarjeta-img" style="background-image:url('https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=800&q=70')">
+            <span class="etiqueta">Más vendido</span>
+          </div>
+          <div class="tarjeta-cuerpo">
+            <h3>París</h3>
+            <p>Luces en los Campos Elíseos, mercado navideño de las Tullerías y cena frente a la Torre Eiffel.</p>
+            <div class="datos"><span class="precio">$1,850</span><span class="duracion">7 días / 6 noches</span></div>
+            <a href="contactos.html?destino=París" class="btn">Reservar</a>
+          </div>
+        </article>
+
+        <article class="tarjeta" data-precio="2100">
+          <div class="tarjeta-img" style="background-image:url('https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?auto=format&fit=crop&w=800&q=70')"></div>
+          <div class="tarjeta-cuerpo">
+            <h3>Nueva York</h3>
+            <p>Árbol del Rockefeller Center, patinaje en Central Park y vitrinas de la Quinta Avenida.</p>
+            <div class="datos"><span class="precio">$2,100</span><span class="duracion">6 días / 5 noches</span></div>
+            <a href="contactos.html?destino=Nueva York" class="btn">Reservar</a>
+          </div>
+        </article>
+
+        <article class="tarjeta" data-precio="2750">
+          <div class="tarjeta-img" style="background-image:url('https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=800&q=70')">
+            <span class="etiqueta">Cupos limitados</span>
+          </div>
+          <div class="tarjeta-cuerpo">
+            <h3>Laplandia</h3>
+            <p>Visita a la casa de Papá Noel, paseo en trineo con renos y noches bajo la aurora boreal.</p>
+            <div class="datos"><span class="precio">$2,750</span><span class="duracion">5 días / 4 noches</span></div>
+            <a href="contactos.html?destino=Laplandia" class="btn">Reservar</a>
+          </div>
+        </article>
+
+        <article class="tarjeta" data-precio="2400">
+          <div class="tarjeta-img" style="background-image:url('https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?auto=format&fit=crop&w=800&q=70')"></div>
+          <div class="tarjeta-cuerpo">
+            <h3>Tokio</h3>
+            <p>Iluminaciones de invierno en Shibuya y Marunouchi, templos nevados y cena de fin de año.</p>
+            <div class="datos"><span class="precio">$2,400</span><span class="duracion">8 días / 7 noches</span></div>
+            <a href="contactos.html?destino=Tokio" class="btn">Reservar</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="contenedor">
+      <a href="index.html" class="logo">Navidad <span>&amp;</span> Viajes</a>
+      <nav>
+        <a href="index.html">Inicio</a>
+        <a href="productos.html">Productos</a>
+        <a href="contactos.html">Contactos</a>
+      </nav>
+      <p>&copy; 2026 Navidad y Viajes. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+  <script src="productos.js"></script>
+</body>
+</html>
